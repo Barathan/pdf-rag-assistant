@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-huggingface
+langchain-text-splitters
+langsmith
+faiss-cpu
+sentence-transformers
+pypdf
+openai
+python-dotenv
+duckduckgo-search
